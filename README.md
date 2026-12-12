@@ -1,6 +1,6 @@
 # i25-8023 NLP Assignment 3: Encoder, Retrieval and Decoder on Amazon Reviews
 
-Repository: https://github.com/ValeenaAfzal/i25-8023-NLP-Assignment3
+Repository: https://github.com/nikhatraghna/i25-8029-NLP-Assignment3
 
 DS 5007 Natural Language Processing, Assignment 3 (section DS-A). A three-stage pipeline on Amazon reviews:
 
@@ -16,8 +16,8 @@ Both Transformers are written from scratch in PyTorch. No pretrained models are 
 ## Layout
 
 ```
-i25-8023_Assignment3_DS-A/
-|-- i25-8023-NLP-Assignment3.ipynb   notebook, every cell executed (Parts A-C + pipeline demo)
+i25-8029_Assignment3_DS-A/
+|-- i25-8029-NLP-Assignment3.ipynb   notebook, every cell executed (Parts A-C + pipeline demo)
 |-- report.pdf                       report
 |-- data/
 |   |-- amazon_subset.csv            the 36,000 sampled reviews with their train/val/test split

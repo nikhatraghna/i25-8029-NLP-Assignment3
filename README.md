@@ -1,4 +1,4 @@
-# i25-8023 NLP Assignment 3: Encoder, Retrieval and Decoder on Amazon Reviews
+# i25-8029 NLP Assignment 3: Encoder, Retrieval and Decoder on Amazon Reviews
 
 Repository: https://github.com/nikhatraghna/i25-8029-NLP-Assignment3
 
